@@ -1,6 +1,6 @@
 Welcome to the laserstack!
 
-- v0.6.0 2022-11-11
+# [v0.6.0 2022-11-11](https://github.com/sdbruder/laserstack/releases/tag/v0.6.0)
 
 With the help of a friend from work (he needed a quick container-ized php setup and I suggested my docker stack to him) we identified a series of small issues which were making the life of a newcomer really difficult. 
 
